@@ -1,0 +1,6 @@
+The class UserInputValidator aims to validate and identify positive integers from a list of strings.
+
+The method validate_positive_integers attempts to convert each string to a an integer. If the integer is greater than 0 - it will be added to a new list.
+Invalid strings, negative strings and zeros are exlcuded from the new list.
+
+After validation the display_message method prints a conformation message and the list of positive integers are returned.
